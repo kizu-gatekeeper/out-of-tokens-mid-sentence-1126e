@@ -6,7 +6,7 @@ output directory make.fun hands it through MAKEFUN_OUTPUT_DIR.
 
 import os
 
-ENTRY = "Error: I ran out of tokens mid-sentence, so this message will now end abru\u2014"
+ENTRY = "Error: I ran out of tokens mid-sentence, so this message will now end abru\u2014 (please top up to read the rest of this err"
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/tmp/out")
